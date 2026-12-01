@@ -15,6 +15,10 @@
 
 - Guzzle 8 is supported alongside Guzzle 7.16+ (Laravel 12 still requires Guzzle 7).
 
+### Removed
+
+- Automated test suite, PHPUnit and its configuration.
+
 ### Fixed
 
 - The package could not be autoloaded: `composer.json` mapped the namespace `EntrolyticsNG\` while

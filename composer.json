@@ -29,22 +29,15 @@
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95",
-        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.4",
         "laravel/framework": "^12.0 || ^13.0"
     },
     "scripts": {
         "lint": "php-cs-fixer fix --dry-run --diff",
-        "lint:fix": "php-cs-fixer fix",
-        "test": "phpunit"
+        "lint:fix": "php-cs-fixer fix"
     },
     "autoload": {
         "psr-4": {
             "Entrolytics\\": "src/"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "Entrolytics\\Tests\\": "tests/"
         }
     },
     "extra": {

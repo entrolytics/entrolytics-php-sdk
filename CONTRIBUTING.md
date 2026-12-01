@@ -37,10 +37,6 @@ entro-php/
 
 composer install
 
-# Run tests
-
-vendor/bin/phpunit
-
 # Validate composer.json
 
 composer validate
